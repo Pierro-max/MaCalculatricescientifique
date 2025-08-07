@@ -1,0 +1,72 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculatrice Scientifique</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="display">
+            <div class="previous-operand" id="previous-operand"></div>
+            <div class="current-operand" id="current-operand">0</div>
+        </div>
+        <div class="buttons">
+            <button class="scientific" onclick="calculateFunction('Math.sin(')">sin</button>
+            <button class="scientific" onclick="calculateFunction('Math.cos(')">cos</button>
+            <button class="scientific" onclick="calculateFunction('Math.tan(')">tan</button>
+            <button class="operation" onclick="clearAll()">AC</button>
+            <button class="operation" onclick="deleteLastChar()">DEL</button>
+            
+            <button class="scientific" onclick="calculateFunction('Math.log(')">ln</button>
+            <button class="scientific" onclick="calculateFunction('Math.log10(')">log</button>
+            <button class="scientific" onclick="appendNumber('Math.PI')">π</button>
+            <button onclick="appendNumber('(')">(</button>
+            <button onclick="appendNumber(')')">)</button>
+            
+            <button onclick="appendNumber('7')">7</button>
+            <button onclick="appendNumber('8')">8</button>
+            <button onclick="appendNumber('9')">9</button>
+            <button class="operation" onclick="appendOperator('/')">÷</button>
+            <button class="scientific" onclick="calculateFunction('Math.sqrt(')">√</button>
+            
+            <button onclick="appendNumber('4')">4</button>
+            <button onclick="appendNumber('5')">5</button>
+            <button onclick="appendNumber('6')">6</button>
+            <button class="operation" onclick="appendOperator('*')">×</button>
+            <button class="scientific" onclick="appendOperator('**')">x^y</button>
+            
+            <button onclick="appendNumber('1')">1</button>
+            <button onclick="appendNumber('2')">2</button>
+            <button onclick="appendNumber('3')">3</button>
+            <button class="operation" onclick="appendOperator('-')">-</button>
+            <button class="scientific" onclick="calculateFunction('factorial(')">x!</button>
+            
+            <button onclick="appendNumber('0')">0</button>
+            <button onclick="appendNumber('.')">.</button>
+            <button class="equals" onclick="calculate()">=</button>
+            <button class="operation" onclick="appendOperator('+')">+</button>
+            <button class="scientific" onclick="appendNumber('%')">%</button>
+        </div>
+        
+        <button class="toggle-scientific" onclick="toggleScientificPanel()">Fonctions scientifiques ▼</button>
+        
+        <div class="scientific-panel" id="scientific-panel">
+            <button class="scientific" onclick="calculateFunction('Math.asin(')">sin⁻¹</button>
+            <button class="scientific" onclick="calculateFunction('Math.acos(')">cos⁻¹</button>
+            <button class="scientific" onclick="calculateFunction('Math.atan(')">tan⁻¹</button>
+            <button class="scientific" onclick="appendNumber('Math.E')">e</button>
+            <button class="scientific" onclick="appendOperator('**2')">x²</button>
+            
+            <button class="scientific" onclick="calculateFunction('Math.pow(10,')">10^x</button>
+            <button class="scientific" onclick="calculateFunction('Math.exp(')">e^x</button>
+            <button class="scientific" onclick="appendOperator('**0.5')">√x</button>
+            <button class="scientific" onclick="appendOperator('*(180/Math.PI)')">rad→deg</button>
+            <button class="scientific" onclick="appendOperator('*(Math.PI/180)')">deg→rad</button>
+        </div>
+    </div>
+    <Script src="script.js"></Script>
+</body>
+</html>
